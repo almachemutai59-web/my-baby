@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Talia ❤️</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #000;
+        color: #fff;
+        overflow: hidden;
+    }
+    .page {
+        display: none;
+        height: 100vh;
+        width: 100vw;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+        box-sizing: border-box;
+        flex-direction: column;
+    }
+    .active {
+        display: flex;
+    }
+    button {
+        position: absolute;
+        bottom: 30px;
+        padding: 10px 20px;
+        font-size: 16px;
+        border: none;
+        background: #ff4d6d;
+        color: white;
+        border-radius: 20px;
+        cursor: pointer;
+    }
+    .play-btn {
+        position: static;
+        margin-top: 20px;
+    }
+</style>
+</head>
+<body>
+
+<!-- Page 1 -->
+<div class="page active">
+    <h1>I love you so much Talia ❤️</h1>
+    <button onclick="nextPage()">Next</button>
+</div>
+
+<!-- Page 2 -->
+<div class="page">
+    <p>
+        I love you more than I can even explain. You’re honestly such a blessing in my life 
+        and you mean the world to me. I wouldn’t want anything about us to be different, 
+        I love whatever it is we have going on. You’re so special to me, like truly one of a kind, 
+        and you’re so beautiful in every single way. I’m so grateful for you.
+    </p>
+    <button onclick="nextPage()">Next</button>
+</div>
+
+<!-- Page 3 -->
+<div class="page">
+    <h1>
+        I love you ma heart ❤️<br><br>
+        You will never know how much I truly love you.<br><br>
+        – Alma
+    </h1>
+    <button onclick="nextPage()">Last thing 🎶</button>
+</div>
+
+<!-- Page 4 -->
+<div class="page">
+    <h2>Play this ❤️</h2>
+    <button class="play-btn" onclick="playMusic()">Tap to play</button>
+</div>
+
+<!-- Hidden audio (YouTube audio stream) -->
+<audio id="music">
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+    let currentPage = 0;
+    const pages = document.querySelectorAll('.page');
+
+    function nextPage() {
+        pages[currentPage].classList.remove('active');
+        currentPage++;
+        if (currentPage < pages.length) {
+            pages[currentPage].classList.add('active');
+        }
+    }
+
+    function playMusic() {
+        window.open("https://youtu.be/4L-BPQVZYXM", "_blank");
+    }
+</script>
+
+</body>
+</html>
